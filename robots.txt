@@ -1,0 +1,13 @@
+# Anthropic crawler opt-out (declaude-firewall)
+# Ref: https://v17.next.forgejo.org/chance/declaude-firewall
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: __usage_ai-training
+Disallow: /
